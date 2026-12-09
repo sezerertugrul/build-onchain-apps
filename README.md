@@ -237,3 +237,4 @@ the post
 commits
 startale
 engagement 
+kripto para ve oyun dünyası
