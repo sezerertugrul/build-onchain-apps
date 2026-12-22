@@ -250,3 +250,4 @@ tarım yapmaya
 Exploration 
 Application 
 ecosystem updates
+Balanced 
